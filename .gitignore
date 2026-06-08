@@ -1,0 +1,113 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# ── Frontend Dependencies ────────────────────────────────────────────────────
+node_modules/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# # ── Backend Virtual Environment ──────────────────────────────────────────────
+# backend/fpstreak/
+# venv/
+# ENV/
+# env/
+# .venv/
+
+# ── Python Cache & Build Files ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# # ── Uploaded Images & User Generated Content ────────────────────────────────
+# backend/uploaded_images/
+
+# ── Expo & React Native ──────────────────────────────────────────────────────
+.expo/
+.expo-shared/
+web-build/
+expo-env.d.ts
+app-example
+/ios
+/android
+
+# ── Native Build Files ──────────────────────────────────────────────────────
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# ── Metro ────────────────────────────────────────────────────────────────────
+.metro-health-check*
+
+# ── Environment Variables ────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ── IDE & Editor Files ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# ── TypeScript ────────────────────────────────────────────────────────────
+*.tsbuildinfo
+.tsc-out/
+
+# ── Logs ───────────────────────────────────────────────────────────────────
+*.log
+logs/
+lerna-debug.log*
+
+# ── Testing & Coverage ────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── macOS & System Files ────────────────────────────────────────────────────
+.DS_Store
+*.pem
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+
+# ── Misc ───────────────────────────────────────────────────────────────────
+*.bak
+*.tmp
+.envrc
+.direnv
